@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/PRODUTOS-LIST/static/css/main.31d6cfe0.css",
+    "main.js": "/PRODUTOS-LIST/static/js/main.834dbf76.js",
+    "static/js/453.f24bede7.chunk.js": "/PRODUTOS-LIST/static/js/453.f24bede7.chunk.js",
+    "index.html": "/PRODUTOS-LIST/index.html",
+    "main.834dbf76.js.map": "/PRODUTOS-LIST/static/js/main.834dbf76.js.map",
+    "453.f24bede7.chunk.js.map": "/PRODUTOS-LIST/static/js/453.f24bede7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.834dbf76.js"
+  ]
+}
